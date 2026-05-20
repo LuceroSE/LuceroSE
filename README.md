@@ -1,16 +1,15 @@
 ## Hi there 👋
 
+I'm Lucero, a 3rd Computer Science international student at Dublin City University from Bolivia
+
+I'm deeply passionate about helping anyone in need and my purpose when creating projects is to develop projects that support and make people's life better
+
+I have experience with Python, C, R, Java, Prolog, JavaScript and React.
+
+Contact: lucero.sangueza.espinoza@gmail.com
+
 <!--
-**LuceroSE/LuceroSE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+my favourite tools, 
+my projects 
+number of repos public/private
 -->
